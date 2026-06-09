@@ -1,8 +1,0 @@
-{
-  "profiles": {
-    "Autofac.BenchmarkProfiling": {
-      "commandLineArgs": "",
-      "commandName": "Project"
-    }
-  }
-}
